@@ -1,0 +1,21 @@
+# Credentials & secrets
+credentials.json
+token.pickle
+.env
+
+# Contact data & logs
+sent_log.csv
+contacts.csv
+*_contacts.csv
+*_send.csv
+*_clean.csv
+*_pipeline.csv
+new_contacts*.csv
+search_fund_*.csv
+test_contacts.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
